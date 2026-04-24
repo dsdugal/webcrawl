@@ -1,0 +1,9 @@
+{
+  "ignored_warnings": [
+    {
+      "fingerprint": "edf687f759ec9765bd5db185dbc615c80af77d6e7e19386fc42934e7a80307af",
+      "note": "Ruby 3.4.9 is pinned intentionally for this application."
+    }
+  ],
+  "brakeman_version": "8.0.4"
+}
